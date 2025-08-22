@@ -1,0 +1,44 @@
+✅ Git Hands-on Checklist
+
+SETUP
+- [ ] git init -> project ko Git repo banao
+- [ ] git status -> repo ka status check karo
+
+FIRST COMMIT
+- [ ] File banao (index.html ya practice-notes.txt)
+- [ ] git add <file> -> staging area mein daalo
+- [ ] git commit -m "First commit"
+
+BRANCHING
+- [ ] git branch feature-1 -> naya branch banao
+- [ ] git checkout feature-1 -> switch karo
+- [ ] File edit karo aur commit karo
+- [ ] git checkout main -> wapas main branch
+- [ ] git merge feature-1 -> feature ko merge karo
+
+REMOTE (GitHub)
+- [ ] git remote add origin <url> -> GitHub connect karo
+- [ ] git push -u origin main -> first push
+- [ ] Browser se ek file edit karo -> fir git pull karo
+
+UNDO / FIX
+- [ ] git log --oneline -> commits dekho
+- [ ] git revert <commit> -> ek commit undo karo safely
+- [ ] git reset --hard <commit> -> force reset try karo (sirf practice ke liye)
+- [ ] git restore <file> -> file ko last commit tak wapas le jao
+
+STASH
+- [ ] File me half kaam karo -> git add .
+- [ ] git stash -> temp save
+- [ ] git stash list -> stash check karo
+- [ ] git stash pop -> wapas lao
+
+FINAL WORKFLOW
+- [ ] git status
+- [ ] git add .
+- [ ] git commit -m "Final changes"
+- [ ] git pull
+- [ ] git push
+
+---
+Is checklist ko follow karke tum 2 ghante me saari Git commands hands-on kar loge.
